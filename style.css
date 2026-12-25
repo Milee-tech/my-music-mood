@@ -1,0 +1,193 @@
+
+/* Basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #fce4ec, #e8eaf6);
+    color: #39304a;
+    min-height: 100vh;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* Header */
+header {
+    padding: 40px 10px;
+}
+
+header h1 {
+    font-size: 42px;
+    color: #8e5a9e;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 17px;
+    color: #71677e;
+}
+
+/* Main section */
+main {
+    max-width: 750px;
+    margin: auto;
+}
+
+main h2 {
+    margin: 25px 0;
+    font-size: 25px;
+}
+
+/* Mood buttons */
+.mood-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.mood-container button {
+    background: white;
+    border: 2px solid transparent;
+    padding: 22px 10px;
+    border-radius: 18px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+}
+
+.mood-container button:hover {
+    background: #e9d5f5;
+    border-color: #b784c7;
+    transform: translateY(-5px);
+}
+
+/* Recommendations */
+#recommendations {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 35px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+#recommendations h2 {
+    color: #8e5a9e;
+}
+
+/* Mobile responsive design */
+@media (max-width: 550px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    .mood-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .mood-container button {
+        padding: 18px 8px;
+        font-size: 15px;
+    }
+
+    #recommendations {
+        padding: 20px 12px;
+    }
+
+    #recommendations li {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #random-song {
+        font-size: 14px;
+        padding: 13px 20px;
+    }
+}
+/* Listen button */
+
+#recommendations li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.listen-btn {
+    background: #a678b5;
+    color: white;
+    text-decoration: none;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.listen-btn:hover {
+    background: #80518f;
+    transform: scale(1.05);
+}
+.favorite-btn {
+    background: #ffe4ec;
+    color: #a34f72;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.favorite-btn:hover {
+    background: #ffc5d8;
+    transform: scale(1.05);
+}
+#random-song {
+    background: #a678b5;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 15px;
+    transition: 0.3s;
+}
+
+#random-song:hover {
+    background: #80518f;
+    transform: scale(1.05);
+}
+
+#random-result {
+    margin: 20px;
+    font-size: 18px;
+    color: #80518f;
+    font-weight: bold;
+    box-align:center;
+}
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    color: #71677e;
+    font-size: 14px;
+    line-height: 1.8;
+}
+.mood-container button:focus {
+    background: #e9d5f5;
+    border-color: #a678b5;
+    outline: none;
+}
